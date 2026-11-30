@@ -65,11 +65,12 @@ main {
   background-color: #444;
   color: #fff;
   text-align: center;
-  padding: 100px;
+  padding: 80px 100px;
 }
 
 .company-detail-left {
   flex: 1;
+
 }
 
 .company-detail-right {
